@@ -9,6 +9,7 @@
 
 <br></br>
 <p><a href="https://x.com/JoeIngeno"><img src="https://img.shields.io/twitter/follow/JoeIngeno?label=%20@JoeIngeno's%20Latest%20Posts&style=social" alt="X"></a></p>
-<!-- BLOG-POST-LIST:START -->- 😂 pointerpointer.com
+<!-- BLOG-POST-LIST:START -->- minipg: PostgreSQL as a single executable progrium.github.io/minipg/ #PostgreSQL #postgres
+https://progrium.github.io/minipg/<br/><br/>- 😂 pointerpointer.com
 https://pointerpointer.com/<br/><br/>- Collection of preserved UI style guides https://aresluna.org/ui-style-guides/ #UI<br/><br/>- Donald Knuth suspends error bounties due to an influx of AI-generated reports https://cs.stanford.edu/~knuth/moratorium.html #AI
-https://stanford.edu<br/><br/>- Does Task Framing Change How Claude Code Works? https://xinyadu.github.io/blog/claude-code-sabotage.html #claude #AI<br/><br/>- Schrödinger&#39;s Pull Requests: The 1,553 Next.js PRs With No Review https://oxynote.io/blog/open-source-projects-2026<br/><br/><!-- BLOG-POST-LIST:END -->
+https://stanford.edu<br/><br/>- Does Task Framing Change How Claude Code Works? https://xinyadu.github.io/blog/claude-code-sabotage.html #claude #AI<br/><br/><!-- BLOG-POST-LIST:END -->
