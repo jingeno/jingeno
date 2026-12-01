@@ -9,7 +9,4 @@
 
 <br></br>
 <p><a href="https://x.com/JoeIngeno"><img src="https://img.shields.io/twitter/follow/JoeIngeno?label=%20@JoeIngeno's%20Latest%20Posts&style=social" alt="X"></a></p>
-<!-- BLOG-POST-LIST:START -->- Amazon S3 now supports reading parts of multipart uploads in progress https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/ #S3 #AWS<br/><br/>- minipg: PostgreSQL as a single executable progrium.github.io/minipg/ #PostgreSQL #postgres
-https://progrium.github.io/minipg/<br/><br/>- 😂 pointerpointer.com
-https://pointerpointer.com/<br/><br/>- Collection of preserved UI style guides https://aresluna.org/ui-style-guides/ #UI<br/><br/>- Donald Knuth suspends error bounties due to an influx of AI-generated reports https://cs.stanford.edu/~knuth/moratorium.html #AI
-https://stanford.edu<br/><br/><!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- Happy Developers Build Better Products… A Message for Management! https://www.youtube.com/watch?v=7Ltt81vBVRg<br/><br/>- Command-line JSON filtering at 20 GB/s https://lemire.me/blog/2026/11/25/command-line-json-filtering-at-20-gb-s/ #JSON<br/><br/>- Meet the New Docker: Built to Run on Trust https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/ #docker<br/><br/>- Serving Qwen via 5,600 Lambdas for fun and 80x negative profit https://noahbuilt.it/writing/qwen-on-5600-lambdas #AWS #Qwen #AI<br/><br/>- Amazon S3 now supports reading parts of multipart uploads in progress https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/ #S3 #AWS<br/><br/><!-- BLOG-POST-LIST:END -->
