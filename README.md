@@ -9,6 +9,6 @@
 
 <br></br>
 <p><a href="https://x.com/JoeIngeno"><img src="https://img.shields.io/twitter/follow/JoeIngeno?label=%20@JoeIngeno's%20Latest%20Posts&style=social" alt="X"></a></p>
-<!-- BLOG-POST-LIST:START -->- Building apps is a system design exercise https://blog.jacobstechtavern.com/p/apps-system-design<br/><br/>- Advent of Code 2026 adventofcode.com/2026
-https://adventofcode.com/2026<br/><br/>- A Correctness Approach for Modern Systems Software https://brooker.co.za/blog/2026/11/30/correctness.html<br/><br/>- Visual Studio Code 1.149 Released code.visualstudio.com/updates/v1_149 #vscode
-https://code.visualstudio.com/updates/v1_149<br/><br/>- Demo Simulator - Gives you the reliability of a recording with control over the pace https://github.com/markrussinovich/DemoSimulator<br/><br/><!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- GitHub Wrapped: 2026 is almost over, time to see your year in code git-wrapped.com
+https://git-wrapped.com/<br/><br/>- Who made this? 😂 www.lookingbusy.com
+https://www.lookingbusy.com/<br/><br/>- How do you build securely when AI is writing more of the code? https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/ #AI<br/><br/>- Dragging SQL into the &#39;90s https://www.youtube.com/watch?v=O9XRIgwDbMw #SQL<br/><br/>- Building apps is a system design exercise https://blog.jacobstechtavern.com/p/apps-system-design<br/><br/><!-- BLOG-POST-LIST:END -->
