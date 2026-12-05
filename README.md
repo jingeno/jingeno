@@ -9,6 +9,6 @@
 
 <br></br>
 <p><a href="https://x.com/JoeIngeno"><img src="https://img.shields.io/twitter/follow/JoeIngeno?label=%20@JoeIngeno's%20Latest%20Posts&style=social" alt="X"></a></p>
-<!-- BLOG-POST-LIST:START -->- Do inconsistent docs hurt AI coding agents? https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/ #AI<br/><br/>- How a tiny HTTP response preview ended up buffering a 64 MB download https://octri.dev/blog/how-a-response-preview-buffered-an-entire-download<br/><br/>- GitHub Wrapped: 2026 is almost over, time to see your year in code git-wrapped.com
+<!-- BLOG-POST-LIST:START -->- <br/><br/>- Do inconsistent docs hurt AI coding agents? https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/ #AI<br/><br/>- How a tiny HTTP response preview ended up buffering a 64 MB download https://octri.dev/blog/how-a-response-preview-buffered-an-entire-download<br/><br/>- GitHub Wrapped: 2026 is almost over, time to see your year in code git-wrapped.com
 https://git-wrapped.com/<br/><br/>- Who made this? 😂 www.lookingbusy.com
-https://www.lookingbusy.com/<br/><br/>- How do you build securely when AI is writing more of the code? https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/ #AI<br/><br/><!-- BLOG-POST-LIST:END -->
+https://www.lookingbusy.com/<br/><br/><!-- BLOG-POST-LIST:END -->
