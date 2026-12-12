@@ -9,5 +9,5 @@
 
 <br></br>
 <p><a href="https://x.com/JoeIngeno"><img src="https://img.shields.io/twitter/follow/JoeIngeno?label=%20@JoeIngeno's%20Latest%20Posts&style=social" alt="X"></a></p>
-<!-- BLOG-POST-LIST:START -->- The bitter lesson for agent memory https://hatchery.build/blog/the-bitter-lesson-for-agent-memory #AI<br/><br/>- A Statement from Cryptography Researchers cryptography-letter.ai
-https://cryptography-letter.ai/<br/><br/>- NATS .NET is the .NET client for NATS, a distributed messaging system https://github.com/nats-io/nats.net #NATS #dotnet<br/><br/>- GitHub Sponsors took a $1,000 fee on a $1,000 donation https://hyperknot.com/blog/github-sponsors-fee-bug/ #github<br/><br/>- VS Code finally supports SHA-256 git repositories https://code.visualstudio.com/updates/v1_150#_support-for-sha-256-repositories #vscode<br/><br/><!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- Claude Coke: Prevent Automated Crime by Agents https://ghollbeck.github.io/claude-coke-blog/ #AI<br/><br/>- The bitter lesson for agent memory https://hatchery.build/blog/the-bitter-lesson-for-agent-memory #AI<br/><br/>- A Statement from Cryptography Researchers cryptography-letter.ai
+https://cryptography-letter.ai/<br/><br/>- NATS .NET is the .NET client for NATS, a distributed messaging system https://github.com/nats-io/nats.net #NATS #dotnet<br/><br/>- GitHub Sponsors took a $1,000 fee on a $1,000 donation https://hyperknot.com/blog/github-sponsors-fee-bug/ #github<br/><br/><!-- BLOG-POST-LIST:END -->
