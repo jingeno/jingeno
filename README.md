@@ -9,5 +9,5 @@
 
 <br></br>
 <p><a href="https://x.com/JoeIngeno"><img src="https://img.shields.io/twitter/follow/JoeIngeno?label=%20@JoeIngeno's%20Latest%20Posts&style=social" alt="X"></a></p>
-<!-- BLOG-POST-LIST:START -->- <br/><br/>- Claude Coke: Prevent Automated Crime by Agents https://ghollbeck.github.io/claude-coke-blog/ #AI<br/><br/>- The bitter lesson for agent memory https://hatchery.build/blog/the-bitter-lesson-for-agent-memory #AI<br/><br/>- A Statement from Cryptography Researchers cryptography-letter.ai
+<!-- BLOG-POST-LIST:START -->- Claude Coke: Prevent Automated Crime by Agents https://ghollbeck.github.io/claude-coke-blog/ #AI<br/><br/>- The bitter lesson for agent memory https://hatchery.build/blog/the-bitter-lesson-for-agent-memory #AI<br/><br/>- A Statement from Cryptography Researchers cryptography-letter.ai
 https://cryptography-letter.ai/<br/><br/>- NATS .NET is the .NET client for NATS, a distributed messaging system https://github.com/nats-io/nats.net #NATS #dotnet<br/><br/><!-- BLOG-POST-LIST:END -->
