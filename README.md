@@ -10,4 +10,4 @@
 <br></br>
 <p><a href="https://x.com/JoeIngeno"><img src="https://img.shields.io/twitter/follow/JoeIngeno?label=%20@JoeIngeno's%20Latest%20Posts&style=social" alt="X"></a></p>
 <!-- BLOG-POST-LIST:START -->- Rewriting Shopify’s Storefront Renderer in Rust shopify.engineering/rust
-https://shopify.engineering/rust<br/><br/>- How Redis Stays Fast with a Single-Threaded Event Loop https://sushantdhiman.dev/blog/redis-decode-2/ #redis<br/><br/>- <br/><br/>- Claude Coke: Prevent Automated Crime by Agents https://ghollbeck.github.io/claude-coke-blog/ #AI<br/><br/>- The bitter lesson for agent memory https://hatchery.build/blog/the-bitter-lesson-for-agent-memory #AI<br/><br/><!-- BLOG-POST-LIST:END -->
+https://shopify.engineering/rust<br/><br/>- How Redis Stays Fast with a Single-Threaded Event Loop https://sushantdhiman.dev/blog/redis-decode-2/ #redis<br/><br/>- Claude Coke: Prevent Automated Crime by Agents https://ghollbeck.github.io/claude-coke-blog/ #AI<br/><br/>- The bitter lesson for agent memory https://hatchery.build/blog/the-bitter-lesson-for-agent-memory #AI<br/><br/><!-- BLOG-POST-LIST:END -->
