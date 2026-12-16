@@ -9,7 +9,5 @@
 
 <br></br>
 <p><a href="https://x.com/JoeIngeno"><img src="https://img.shields.io/twitter/follow/JoeIngeno?label=%20@JoeIngeno's%20Latest%20Posts&style=social" alt="X"></a></p>
-<!-- BLOG-POST-LIST:START -->- Evangelion UI - React components for alarms, telemetry and control rooms www.ff.bio/ui/evangelion #react
-https://www.ff.bio/ui/evangelion<br/><br/>- How to choose the next safe step in application modernization https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/ #AI<br/><br/>- Cat Petting Simulator pet-the-cat.pages.dev
-https://pet-the-cat.pages.dev/<br/><br/>- Is your network response making your app feel janky? https://pulkit.club/flutter-json-decoding/<br/><br/>- Rewriting Shopify’s Storefront Renderer in Rust shopify.engineering/rust
-https://shopify.engineering/rust<br/><br/><!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- More agents, fewer blind spots: Inside GitHub Copilot code review https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/ #github #copilot #AI<br/><br/>- The identity shift you need to make as a software engineer https://newsletter.eng-leadership.com/p/the-identity-shift-you-need-to-make<br/><br/>- Should You Formally Verify Your Code? Tests vs. Lean Proofs https://www.youtube.com/watch?v=XoszFVHsCCE<br/><br/>- OnlySpans: The advanced C# I used to make TinyFFR fast https://benbowen.blog/post/advanced-csharp-used-to-make-tinyffr #csharp #dotnet<br/><br/>- Evangelion UI - React components for alarms, telemetry and control rooms www.ff.bio/ui/evangelion #react
+https://www.ff.bio/ui/evangelion<br/><br/><!-- BLOG-POST-LIST:END -->
