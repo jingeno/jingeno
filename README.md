@@ -9,5 +9,5 @@
 
 <br></br>
 <p><a href="https://x.com/JoeIngeno"><img src="https://img.shields.io/twitter/follow/JoeIngeno?label=%20@JoeIngeno's%20Latest%20Posts&style=social" alt="X"></a></p>
-<!-- BLOG-POST-LIST:START -->- Claudnt: A chatbot that refuses every request https://www.daniellitt.com/research-preview/ #claudnt #claude #AI<br/><br/>- Don’t Pay Claude API Rates https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html #claude #AI<br/><br/>- MIT + NO CLAUDE License &lpar;MITNC-1.0&rpar; github.com/the-shop/mitnc #claude #AI
-https://github.com/the-shop/mitnc<br/><br/>- What code looks like when you&#39;re blind https://quin.fyi/posts/what-code-looks-like.html<br/><br/>- OpenAI shuts down experimental model after agents create an AI ‘daughter,’ organize a wedding https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html #OpenAI #AI<br/><br/><!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- How Redis Store Data, Do Networking &amp; Process Commands https://sushantdhiman.dev/blog/redis-decode-3/ #redis<br/><br/>- Claudnt: A chatbot that refuses every request https://www.daniellitt.com/research-preview/ #claudnt #claude #AI<br/><br/>- Don’t Pay Claude API Rates https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html #claude #AI<br/><br/>- MIT + NO CLAUDE License &lpar;MITNC-1.0&rpar; github.com/the-shop/mitnc #claude #AI
+https://github.com/the-shop/mitnc<br/><br/>- What code looks like when you&#39;re blind https://quin.fyi/posts/what-code-looks-like.html<br/><br/><!-- BLOG-POST-LIST:END -->
