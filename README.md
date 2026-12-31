@@ -9,5 +9,5 @@
 
 <br></br>
 <p><a href="https://x.com/JoeIngeno"><img src="https://img.shields.io/twitter/follow/JoeIngeno?label=%20@JoeIngeno's%20Latest%20Posts&style=social" alt="X"></a></p>
-<!-- BLOG-POST-LIST:START -->- Inside the Mind of a DeepSeek Engineer https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer #deepseek #AI<br/><br/>- Time to DeClaud de-claude.net #declaud #claude #AI
-https://de-claude.net/<br/><br/>- Fast ISO Week Date Algorithms https://www.benjoffe.com/fast-iso-week-date<br/><br/>- How Postgres Actually Gets Built https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/ #Postgres #PostgreSQL<br/><br/><!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- Check if Claude&#39;s trojan ran on your device https://github.com/LayoutXML/Umber-Finch-check #claude #AI<br/><br/>- <br/><br/>- Inside the Mind of a DeepSeek Engineer https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer #deepseek #AI<br/><br/>- Time to DeClaud de-claude.net #declaud #claude #AI
+https://de-claude.net/<br/><br/>- Fast ISO Week Date Algorithms https://www.benjoffe.com/fast-iso-week-date<br/><br/><!-- BLOG-POST-LIST:END -->
