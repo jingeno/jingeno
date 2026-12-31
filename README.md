@@ -9,5 +9,5 @@
 
 <br></br>
 <p><a href="https://x.com/JoeIngeno"><img src="https://img.shields.io/twitter/follow/JoeIngeno?label=%20@JoeIngeno's%20Latest%20Posts&style=social" alt="X"></a></p>
-<!-- BLOG-POST-LIST:START -->- Check if Claude&#39;s trojan ran on your device https://github.com/LayoutXML/Umber-Finch-check #claude #AI<br/><br/>- Inside the Mind of a DeepSeek Engineer https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer #deepseek #AI<br/><br/>- Time to DeClaud de-claude.net #declaud #claude #AI
-https://de-claude.net/<br/><br/>- Fast ISO Week Date Algorithms https://www.benjoffe.com/fast-iso-week-date<br/><br/><!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- Fraude - Anthorpic wall of shame edison-land.github.io/fraude/ #fraude #claude #anthropic #AI<br/><br/>- FastAPI now supports MCP &lpar;powered by FastMCP&rpar; fastapi.tiangolo.com/tutorial/mcp/ #FastAPI #FastMCP #MCP #AI
+https://fastapi.tiangolo.com/tutorial/mcp/<br/><br/>- Beyond the Git bottleneck: scaling Git on any server https://www.source.dev/journal/beyond-the-git-bottleneck #git<br/><br/>- Check if Claude&#39;s trojan ran on your device https://github.com/LayoutXML/Umber-Finch-check #claude #AI<br/><br/>- <br/><br/><!-- BLOG-POST-LIST:END -->
